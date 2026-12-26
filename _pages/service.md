@@ -14,7 +14,8 @@ nav_order: 6
   <h2>2027</h2>
   <div class="service-items">
     <div class="service-row"><span class="service-venue">NAACL</span><span class="service-role role-organizer">Volunteer Chair</span></div>
-    <div class="service-row"><span class="service-venue">ACL</span><span class="service-role role-sac">Senior Area Chair</span><span class="service-role role-organizer">Standing Committee on Peer Review (Member)</span></div>
+    <div class="service-row"><span class="service-venue">ACL</span><span class="service-role role-sac">Senior Area Chair</span></div>
+    <div class="service-row"><span class="service-venue">ACL Standing Committee on Peer Review (COPR)</span><span class="service-role role-organizer">Member</span></div>
   </div>
 </div>
 
